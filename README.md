@@ -4,6 +4,10 @@
 
 Открыта к предложениям на позицию junior аналитика данных.
 
+Способы связи:
+- tg: @Elerrina
+- e-mail: natalia.kostylevskaya@yandex.ru
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
